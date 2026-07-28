@@ -1,8 +1,10 @@
-# vinext-starter
+# George Russell Racing Portfolio
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+[View the live website →](https://george-russell-racing-portfolio.bubbly-tune-0894.chatgpt.site)
+
+A modern editorial racing portfolio shaped by performance, precision, and
+creative collaboration. Built with
+[vinext](https://github.com/cloudflare/vinext).
 
 ## Prerequisites
 
